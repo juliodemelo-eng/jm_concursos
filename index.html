@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Concursos_jm - Alta Performance</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+  
+  <!-- CAMADA 1: TELA INICIAL (HOME) -->
+  <div id="layer-home" class="layer active">
+    <header class="app-header">
+      <div class="header-content">
+        <h1>Meus Concursos</h1>
+        <span class="subtitle">Escolha seu foco</span>
+      </div>
+    </header>
+    <main class="app-content">
+      <div class="concursos-list">
+        
+        <button class="concurso-card" data-concurso="pp_rn">
+          <i class="ph-duotone ph-student"></i>
+          <div class="concurso-info">
+            <h3>Polícia Penal - RN</h3>
+            <p>Instituto Avalia</p>
+          </div>
+          <i class="ph-bold ph-caret-right"></i>
+        </button>
+
+        <button class="concurso-card disabled" disabled>
+          <i class="ph-duotone ph-plus-circle"></i>
+          <div class="concurso-info">
+            <h3>Adicionar Novo Concurso</h3>
+            <p>Em breve</p>
+          </div>
+        </button>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- CAMADA 2: PAINEL DE ESTUDOS -->
+  <div id="layer-study" class="layer">
+    <header class="app-header study-header">
+      <button id="btn-back" class="btn-back" title="Voltar">
+        <i class="ph-bold ph-arrow-left"></i>
+      </button>
+      <div class="header-content">
+        <h1 id="study-title">Polícia Penal - RN</h1>
+        <span class="subtitle">Painel de Estudos</span>
+      </div>
+      <div style="width: 40px"></div> <!-- Spacer to balance flex layout -->
+    </header>
+
+    <main class="app-content">
+      
+      <!-- ABA: QUESTÕES -->
+      <section id="tab-questoes" class="tab-content active">
+        <div class="score-board">
+          <div class="score correct">
+            <i class="ph-fill ph-check-circle"></i>
+            <span id="score-correct">0</span>
+          </div>
+          <div class="score wrong">
+            <i class="ph-fill ph-x-circle"></i>
+            <span id="score-wrong">0</span>
+          </div>
+        </div>
+
+        <div class="filters">
+          <div class="select-wrapper">
+            <i class="ph ph-funnel"></i>
+            <select id="filter-disciplina">
+              <option value="all">Todas as Disciplinas</option>
+              <!-- Preenchido via JS -->
+            </select>
+          </div>
+        </div>
+
+        <div id="questoes-container" class="cards-container">
+          <!-- Preenchido via JS -->
+        </div>
+      </section>
+
+      <!-- ABA: LINKS -->
+      <section id="tab-links" class="tab-content">
+        <div class="section-header">
+          <i class="ph-duotone ph-book-bookmark"></i>
+          <h2>Legislação Seca</h2>
+        </div>
+        <div id="links-container" class="cards-container">
+          <!-- Preenchido via JS -->
+        </div>
+      </section>
+
+      <!-- ABA: VÍDEOS -->
+      <section id="tab-videos" class="tab-content">
+        <div class="section-header">
+          <i class="ph-duotone ph-video-camera"></i>
+          <h2>Videoaulas</h2>
+        </div>
+        <div id="videos-container" class="cards-container">
+          <!-- Preenchido via JS -->
+        </div>
+      </section>
+
+    </main>
+
+    <!-- BOTTOM NAVIGATION -->
+    <nav class="bottom-nav">
+      <button class="nav-item active" data-target="tab-questoes">
+        <div class="nav-icon-wrapper">
+          <i class="ph ph-list-checks"></i>
+        </div>
+        <span>Questões</span>
+      </button>
+      <button class="nav-item" data-target="tab-links">
+        <div class="nav-icon-wrapper">
+          <i class="ph ph-link"></i>
+        </div>
+        <span>Links</span>
+      </button>
+      <button class="nav-item" data-target="tab-videos">
+        <div class="nav-icon-wrapper">
+          <i class="ph ph-play-circle"></i>
+        </div>
+        <span>Vídeos</span>
+      </button>
+    </nav>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

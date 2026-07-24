@@ -1,0 +1,290 @@
+// Estado Global
+const state = {
+  db: null,              // Dados completos carregados do JSON
+  currentConcurso: null, // ID do concurso atual (ex: 'pp_rn')
+  questoes: [],
+  links: [],
+  videos: [],
+  score: { correct: 0, wrong: 0 }
+};
+
+// Elementos DOM - Camadas
+const layerHome = document.getElementById('layer-home');
+const layerStudy = document.getElementById('layer-study');
+const btnBack = document.getElementById('btn-back');
+const concursoCards = document.querySelectorAll('.concurso-card:not(.disabled)');
+const studyTitle = document.getElementById('study-title');
+
+// Elementos DOM - Abas e Conteúdo
+const navItems = document.querySelectorAll('.nav-item');
+const tabContents = document.querySelectorAll('.tab-content');
+const questoesContainer = document.getElementById('questoes-container');
+const linksContainer = document.getElementById('links-container');
+const videosContainer = document.getElementById('videos-container');
+const filterDisciplina = document.getElementById('filter-disciplina');
+const scoreCorrectEl = document.getElementById('score-correct');
+const scoreWrongEl = document.getElementById('score-wrong');
+
+// Inicialização
+async function init() {
+  setupNavigation();
+  setupLayers();
+  await loadData();
+}
+
+// Carregar Dados do JSON
+async function loadData() {
+  try {
+    console.log("Iniciando fetch do data.json...");
+    const response = await fetch('data.json');
+    if (!response.ok) throw new Error("Erro na rede ao buscar data.json: " + response.status);
+    state.db = await response.json();
+    console.log("Dados carregados com sucesso:", state.db);
+  } catch (error) {
+    console.error("Erro ao carregar data.json:", error);
+    alert("Não foi possível carregar os dados. Verifique o console para mais detalhes.");
+  }
+}
+
+// Configurar Camadas (Navegação Home <-> Study)
+function setupLayers() {
+  concursoCards.forEach(card => {
+    card.addEventListener('click', () => {
+      try {
+        const concursoId = card.getAttribute('data-concurso');
+        const concursoName = card.querySelector('h3').textContent;
+        console.log(`Card clicado: ID=${concursoId}, Nome=${concursoName}`);
+        openStudyPanel(concursoId, concursoName);
+      } catch (err) {
+        console.error("Erro no clique do card:", err);
+      }
+    });
+  });
+
+  btnBack.addEventListener('click', () => {
+    layerStudy.classList.remove('active');
+    layerHome.classList.add('active');
+  });
+}
+
+function openStudyPanel(concursoId, concursoName) {
+  try {
+    console.log(`Abrindo painel para: ${concursoId}`);
+    if (!state.db || !state.db[concursoId]) {
+      alert("Dados não encontrados para este concurso.");
+      return;
+    }
+
+    // Setar estado atual
+    state.currentConcurso = concursoId;
+    const data = state.db[concursoId];
+    state.questoes = data.questoes || [];
+    state.links = data.links || [];
+    state.videos = data.videos || [];
+    state.score = { correct: 0, wrong: 0 };
+
+    // Atualizar UI
+    studyTitle.textContent = concursoName;
+    scoreCorrectEl.textContent = '0';
+    scoreWrongEl.textContent = '0';
+    
+    // Reseta abas (força voltar pra aba Questões ao abrir um concurso novo)
+    navItems.forEach(nav => nav.classList.remove('active'));
+    tabContents.forEach(tab => tab.classList.remove('active'));
+    document.querySelector('[data-target="tab-questoes"]').classList.add('active');
+    document.getElementById('tab-questoes').classList.add('active');
+
+    // Renderizar Conteúdo
+    renderFilters();
+    renderQuestoes('all');
+    renderLinks();
+    renderVideos();
+
+    // Transição de Camada
+    layerHome.classList.remove('active');
+    layerStudy.classList.add('active');
+    console.log("Painel de estudos aberto com sucesso e tela avançada.");
+  } catch (error) {
+    console.error("Erro ao abrir o painel de estudos:", error);
+  }
+}
+
+// Configurar Navegação Inferior (Abas)
+function setupNavigation() {
+  navItems.forEach(item => {
+    item.addEventListener('click', () => {
+      navItems.forEach(nav => nav.classList.remove('active'));
+      tabContents.forEach(tab => tab.classList.remove('active'));
+      
+      item.classList.add('active');
+      const targetId = item.getAttribute('data-target');
+      document.getElementById(targetId).classList.add('active');
+    });
+  });
+  setupFilterListener();
+}
+
+// Filtros
+function renderFilters() {
+  const disciplinas = [...new Set(state.questoes.map(q => q.disciplina))];
+  
+  filterDisciplina.innerHTML = '<option value="all">Todas as Disciplinas</option>';
+  
+  disciplinas.forEach(d => {
+    const option = document.createElement('option');
+    option.value = d;
+    option.textContent = d;
+    filterDisciplina.appendChild(option);
+  });
+}
+
+function setupFilterListener() {
+  filterDisciplina.addEventListener('change', (e) => {
+    renderQuestoes(e.target.value);
+  });
+}
+
+// Renderizar Questões (Flashcards)
+function renderQuestoes(filter) {
+  questoesContainer.innerHTML = '';
+  
+  let filtered = state.questoes;
+  if (filter !== 'all') {
+    filtered = state.questoes.filter(q => q.disciplina === filter);
+  }
+
+  if (filtered.length === 0) {
+    questoesContainer.innerHTML = '<p style="text-align:center; color: var(--text-muted); margin-top: 2rem;">Nenhuma questão encontrada.</p>';
+    return;
+  }
+
+  filtered.forEach(q => {
+    const card = document.createElement('div');
+    card.className = 'card questao-card';
+    
+    // Agora 'alternativas' é um objeto. Usamos Object.keys para iterar.
+    let alternativasHtml = '';
+    if (q.alternativas && typeof q.alternativas === 'object' && !Array.isArray(q.alternativas)) {
+      alternativasHtml = Object.keys(q.alternativas).map(key => {
+        return `
+          <button class="btn-alt btn-alt-multi" data-val="${key}">
+            <span class="alt-letter">${key}</span>
+            <span class="alt-text">${q.alternativas[key]}</span>
+          </button>
+        `;
+      }).join('');
+    } else if (Array.isArray(q.alternativas)) {
+      // Fallback caso ainda existam questões no formato antigo (array)
+      alternativasHtml = q.alternativas.map(alt => `
+        <button class="btn-alt" data-val="${alt}">
+          ${alt}
+        </button>
+      `).join('');
+    }
+
+    card.innerHTML = `
+      <span class="disciplina">${q.disciplina}</span>
+      <p class="enunciado">${q.enunciado}</p>
+      <div class="alternativas-col">
+        ${alternativasHtml}
+      </div>
+      <div class="feedback">
+        <div class="feedback-header"></div>
+        <div class="feedback-text">${q.comentario}</div>
+      </div>
+    `;
+
+    const btns = card.querySelectorAll('.btn-alt');
+    const feedback = card.querySelector('.feedback');
+    const feedbackHeader = card.querySelector('.feedback-header');
+
+    btns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        if (btn.classList.contains('selected') || btns[0].disabled) return;
+        
+        btns.forEach(b => b.disabled = true);
+        
+        const selected = btn.getAttribute('data-val');
+        // Usar q.gabarito em vez de q.resposta conforme novo data.json (com fallback)
+        const isCorrect = selected === (q.gabarito || q.resposta);
+
+        btn.classList.add('selected');
+        btn.classList.add(isCorrect ? 'correct' : 'wrong');
+        
+        if (!isCorrect) {
+          btns.forEach(b => {
+            if(b.getAttribute('data-val') === (q.gabarito || q.resposta)) {
+              b.style.borderColor = 'var(--correct-border)';
+              b.style.color = 'var(--correct-text)';
+              b.style.backgroundColor = 'var(--correct-bg)';
+            }
+          });
+        }
+
+        if (isCorrect) {
+          state.score.correct++;
+          scoreCorrectEl.textContent = state.score.correct;
+          feedback.classList.add('correct-feedback');
+          feedbackHeader.innerHTML = '<i class="ph-fill ph-check-circle"></i> Você Acertou!';
+        } else {
+          state.score.wrong++;
+          scoreWrongEl.textContent = state.score.wrong;
+          feedback.classList.add('wrong-feedback');
+          feedbackHeader.innerHTML = '<i class="ph-fill ph-x-circle"></i> Você Errou!';
+        }
+
+        feedback.classList.add('show');
+      });
+    });
+
+    questoesContainer.appendChild(card);
+  });
+}
+
+// Renderizar Links
+function renderLinks() {
+  linksContainer.innerHTML = '';
+  
+  if(state.links.length === 0) {
+     linksContainer.innerHTML = '<p style="text-align:center; color: var(--text-muted); margin-top: 2rem;">Nenhum link encontrado.</p>';
+     return;
+  }
+
+  state.links.forEach(link => {
+    const card = document.createElement('div');
+    card.className = 'card media-card';
+    card.innerHTML = `
+      <h3>${link.titulo}</h3>
+      <a href="${link.url}" target="_blank" rel="noopener noreferrer" class="btn-action">
+        <i class="ph-bold ph-book-open"></i> Ler Lei Seca
+      </a>
+    `;
+    linksContainer.appendChild(card);
+  });
+}
+
+// Renderizar Vídeos
+function renderVideos() {
+  videosContainer.innerHTML = '';
+  
+  if(state.videos.length === 0) {
+     videosContainer.innerHTML = '<p style="text-align:center; color: var(--text-muted); margin-top: 2rem;">Nenhum vídeo encontrado.</p>';
+     return;
+  }
+
+  state.videos.forEach(video => {
+    const card = document.createElement('div');
+    card.className = 'card media-card';
+    // Utilizando video.titulo com base na atualização do JSON (com fallback para assunto)
+    card.innerHTML = `
+      <h3>${video.titulo || video.assunto}</h3>
+      <a href="${video.url}" target="_blank" rel="noopener noreferrer" class="btn-action youtube">
+        <i class="ph-bold ph-youtube-logo"></i> Assistir Aula
+      </a>
+    `;
+    videosContainer.appendChild(card);
+  });
+}
+
+// Rodar App
+init();

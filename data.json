@@ -1,0 +1,655 @@
+{
+  "pp_rn": {
+    "questoes": [
+      {
+        "id": 1,
+        "disciplina": "Execução Penal (Peso 2)",
+        "assunto": "Faltas Disciplinares",
+        "enunciado": "Segundo a Lei nº 7.210/1984, constitui falta grave a conduta do condenado à pena privativa de liberdade que:",
+        "alternativas": {
+          "A": "Descumprir as datas estipuladas para a devolução de livros da biblioteca.",
+          "B": "Reclamar formalmente, sem justificativa, das condições da alimentação.",
+          "C": "Apresentar-se com o uniforme despadronizado no banho de sol.",
+          "D": "Tiver em sua posse, utilizar ou fornecer aparelho telefônico que permita a comunicação com outros presos ou com o ambiente externo.",
+          "E": "Deixar de participar voluntariamente das atividades laborais."
+        },
+        "gabarito": "D",
+        "comentario": "Art. 50, inciso VII, da LEP. Posse ou uso de celular é falta grave e gera isolamento."
+      },
+      {
+        "id": 2,
+        "disciplina": "Execução Penal (Peso 2)",
+        "assunto": "Trabalho do Preso",
+        "enunciado": "Em relação ao trabalho do preso, conforme a Lei de Execução Penal, assinale a alternativa correta:",
+        "alternativas": {
+          "A": "O trabalho do preso está sujeito ao regime da Consolidação das Leis do Trabalho (CLT).",
+          "B": "A jornada normal de trabalho não será inferior a 6 nem superior a 8 horas, com descanso nos domingos e feriados.",
+          "C": "O trabalho externo é admissível para os presos em regime fechado, exclusivamente em serviços privados.",
+          "D": "A remuneração do preso não poderá ser inferior a um salário mínimo vigente.",
+          "E": "O trabalho é opcional para o condenado à pena privativa de liberdade, dependendo de sua vontade expressa."
+        },
+        "gabarito": "B",
+        "comentario": "Art. 33 da LEP. O trabalho NÃO está sujeito à CLT. A remuneração não pode ser inferior a 3/4 do salário mínimo."
+      },
+      {
+        "id": 3,
+        "disciplina": "Execução Penal (Peso 2)",
+        "assunto": "Regimes Prisionais",
+        "enunciado": "A execução da pena privativa de liberdade ficará sujeita à forma regressiva, com a transferência para qualquer dos regimes mais rigorosos, quando o condenado:",
+        "alternativas": {
+          "A": "Praticar fato definido como crime culposo.",
+          "B": "Sofrer condenação, por crime anterior, cuja pena, somada ao restante da pena em execução, torne incabível o regime atual.",
+          "C": "Cometer falta disciplinar de natureza média ou grave.",
+          "D": "Deixar de cumprir, sem justificativa, as cotas de leitura mensais estipuladas pelo presídio.",
+          "E": "Recusar-se a receber visita familiar por mais de 3 meses consecutivos."
+        },
+        "gabarito": "B",
+        "comentario": "Art. 118, inciso II, da LEP. A regressão ocorre quando o preso pratica fato definido como crime doloso ou falta grave."
+      },
+      {
+        "id": 4,
+        "disciplina": "Execução Penal (Peso 2)",
+        "assunto": "Regime Disciplinar Diferenciado (RDD)",
+        "enunciado": "Sobre o Regime Disciplinar Diferenciado (RDD), nos termos da LEP alterada pelo Pacote Anticrime, assinale a correta:",
+        "alternativas": {
+          "A": "A duração máxima do RDD é de até 360 dias, sem possibilidade de prorrogação.",
+          "B": "O preso terá direito a visitas quinzenais, de duas pessoas por vez, sem contar as crianças, com duração de duas horas.",
+          "C": "O preso terá direito a banho de sol de 2 horas diárias, em grupos de até 4 presos, desde que não haja contato com presos do mesmo grupo criminoso.",
+          "D": "O RDD pode ser aplicado de ofício pelo diretor do estabelecimento prisional.",
+          "E": "É vedada a aplicação do RDD a presos provisórios, sendo exclusivo para os condenados."
+        },
+        "gabarito": "C",
+        "comentario": "Art. 52, IV, da LEP. Duração de até 2 anos; visitas quinzenais de 2 horas (não conta criança); exige decisão judicial prévia; aplica-se também a provisórios."
+      },
+      {
+        "id": 5,
+        "disciplina": "Execução Penal (Peso 2)",
+        "assunto": "Saída Temporária",
+        "enunciado": "A autorização para a saída temporária dos estabelecimentos penais, sem vigilância direta, será concedida por ato motivado do Juiz da Execução. Essa autorização NÃO é cabível para:",
+        "alternativas": {
+          "A": "Visita à família.",
+          "B": "Frequência a curso supletivo profissionalizante.",
+          "C": "Participação em atividades que concorram para o retorno ao convívio social.",
+          "D": "Condenados que cumprem pena em regime fechado.",
+          "E": "Condenados que cumprem pena em regime semiaberto com bom comportamento."
+        },
+        "gabarito": "D",
+        "comentario": "Art. 122 da LEP. A saída temporária é exclusiva dos presos do regime SEMIABERTO. Preso no regime fechado só tem direito à Permissão de Saída (com escolta)."
+      },
+      {
+        "id": 6,
+        "disciplina": "Execução Penal (Peso 2)",
+        "assunto": "Faltas Disciplinares",
+        "enunciado": "Com o advento de novas legislações que alteraram a LEP, passou a ser expressamente considerada falta de natureza GRAVE a conduta do condenado que:",
+        "alternativas": {
+          "A": "Deixar de realizar higiene pessoal diária na cela.",
+          "B": "Recusar-se a participar do exame de classificação biológica.",
+          "C": "Recusar-se a submeter-se ao procedimento de identificação do perfil genético.",
+          "D": "Desrespeitar as regras de uso da biblioteca penitenciária.",
+          "E": "Entregar correspondência a outro detento sem o uso do sistema regular dos correios."
+        },
+        "gabarito": "C",
+        "comentario": "Art. 50, VIII, da LEP. A recusa na identificação do perfil genético (coleta de DNA) é falta grave introduzida recentemente na legislação."
+      },
+      {
+        "id": 7,
+        "disciplina": "Execução Penal (Peso 2)",
+        "assunto": "Remição da Pena",
+        "enunciado": "O condenado que cumpre a pena em regime fechado ou semiaberto poderá remir parte do tempo de execução da pena por meio do trabalho ou do estudo. A contagem do tempo para o trabalho é feita à razão de:",
+        "alternativas": {
+          "A": "1 (um) dia de pena a cada 1 (um) dia de trabalho.",
+          "B": "1 (um) dia de pena a cada 2 (dois) dias de trabalho.",
+          "C": "1 (um) dia de pena a cada 3 (três) dias de trabalho.",
+          "D": "2 (dois) dias de pena a cada 3 (três) dias de trabalho.",
+          "E": "3 (três) dias de pena a cada 5 (cinco) dias de trabalho."
+        },
+        "gabarito": "C",
+        "comentario": "Art. 126, § 1º, II, da LEP. A remição pelo trabalho se dá na proporção de 1 dia de pena a cada 3 dias de trabalho."
+      },
+      {
+        "id": 8,
+        "disciplina": "Execução Penal (Peso 2)",
+        "assunto": "Assistência ao Preso",
+        "enunciado": "A LEP estabelece que a assistência ao preso e ao internado é dever do Estado, objetivando prevenir o crime e orientar o retorno à convivência em sociedade. Qual das seguintes NÃO é uma espécie de assistência expressamente prevista na LEP?",
+        "alternativas": {
+          "A": "Assistência Material.",
+          "B": "Assistência à Saúde.",
+          "C": "Assistência Política.",
+          "D": "Assistência Educacional.",
+          "E": "Assistência Religiosa."
+        },
+        "gabarito": "C",
+        "comentario": "Art. 11 da LEP. As assistências são: material, saúde, jurídica, educacional, social e religiosa. Não existe assistência política."
+      },
+      {
+        "id": 9,
+        "disciplina": "Execução Penal (Peso 2)",
+        "assunto": "Órgãos da Execução Penal",
+        "enunciado": "De acordo com a Lei de Execução Penal, NÃO é considerado órgão da execução penal o(a):",
+        "alternativas": {
+          "A": "Conselho Nacional de Política Criminal e Penitenciária.",
+          "B": "Juízo da Execução.",
+          "C": "Conselho da Comunidade.",
+          "D": "Polícia Militar do Estado.",
+          "E": "Defensoria Pública."
+        },
+        "gabarito": "D",
+        "comentario": "Art. 61 da LEP. São órgãos: CNPCP, Juízo da Execução, MP, Conselho Penitenciário, Departamentos Penitenciários, Patronato, Conselho da Comunidade e Defensoria Pública. PM não é órgão de execução penal."
+      },
+      {
+        "id": 10,
+        "disciplina": "Execução Penal (Peso 2)",
+        "assunto": "Estabelecimentos Penais",
+        "enunciado": "A Penitenciária destina-se ao condenado à pena de reclusão, em regime:",
+        "alternativas": {
+          "A": "Aberto.",
+          "B": "Semiaberto.",
+          "C": "Fechado.",
+          "D": "Fechado ou semiaberto.",
+          "E": "Qualquer regime."
+        },
+        "gabarito": "C",
+        "comentario": "Art. 87 da LEP. A Penitenciária é para reclusão em regime fechado. Colônia Agrícola/Industrial para o semiaberto. Casa do Albergado para o aberto."
+      },
+      {
+        "id": 11,
+        "disciplina": "Execução Penal (Peso 2)",
+        "assunto": "Monitoração Eletrônica",
+        "enunciado": "O juiz poderá definir a fiscalização por meio da monitoração eletrônica em algumas hipóteses. Assinale a correta:",
+        "alternativas": {
+          "A": "Para autorizar a saída temporária no regime semiaberto.",
+          "B": "Para presos preventivos, como regra geral e obrigatória.",
+          "C": "Para o condenado que cumpre pena em regime fechado, durante o trabalho interno.",
+          "D": "Apenas para o condenado ao regime aberto.",
+          "E": "É vedado o uso de monitoração eletrônica para presos em prisão domiciliar."
+        },
+        "gabarito": "A",
+        "comentario": "Art. 146-B, II, da LEP. A monitoração eletrônica pode ser usada na saída temporária no regime semiaberto ou em casos de prisão domiciliar."
+      },
+      {
+        "id": 12,
+        "disciplina": "Execução Penal (Peso 2)",
+        "assunto": "Conselho da Comunidade",
+        "enunciado": "Haverá, em cada comarca, um Conselho da Comunidade composto por diversos representantes. Qual destes NÃO é um membro obrigatório previsto pela LEP?",
+        "alternativas": {
+          "A": "Representante de associação comercial ou industrial.",
+          "B": "Advogado indicado pela Seção da Ordem dos Advogados do Brasil.",
+          "C": "Defensor Público indicado pelo Defensor Público Geral.",
+          "D": "Delegado de Polícia titular do distrito mais próximo.",
+          "E": "Assistente Social escolhido pela Delegacia Seccional do Conselho Nacional de Assistentes Sociais."
+        },
+        "gabarito": "D",
+        "comentario": "Art. 80 da LEP. O Conselho da Comunidade é formado por representante da associação comercial, advogado (OAB), Defensor Público e Assistente Social. O Delegado não faz parte."
+      },
+      {
+        "id": 13,
+        "disciplina": "Execução Penal (Peso 2)",
+        "assunto": "Defensoria Pública",
+        "enunciado": "Incumbe à Defensoria Pública zelar pelos direitos dos necessitados. É atribuição do Defensor Público no processo de execução, EXCETO:",
+        "alternativas": {
+          "A": "Requerer todas as providências necessárias ao desenvolvimento do processo penitenciário.",
+          "B": "Requerer a aplicação de sanção disciplinar ao preso que desrespeitar normas internas.",
+          "C": "Requerer a emissão anual do atestado de pena a cumprir.",
+          "D": "Visitar os estabelecimentos penais, promovendo, quando for o caso, a apuração de responsabilidades.",
+          "E": "Requerer a concessão de livramento condicional e outros benefícios."
+        },
+        "gabarito": "B",
+        "comentario": "A Defensoria atua na defesa dos direitos do preso (Art. 81-B). Requerer sanção disciplinar é função da autoridade administrativa (Diretor), não do Defensor Público."
+      },
+      {
+        "id": 14,
+        "disciplina": "Execução Penal (Peso 2)",
+        "assunto": "Permissão de Saída",
+        "enunciado": "A permissão de saída, que é concedida mediante escolta, será autorizada ao condenado em regime fechado, semiaberto ou ao preso provisório, em razão de:",
+        "alternativas": {
+          "A": "Frequência a curso supletivo.",
+          "B": "Boa conduta carcerária por mais de 12 meses ininterruptos.",
+          "C": "Falecimento ou doença grave do cônjuge, companheira, ascendente, descendente ou irmão.",
+          "D": "Visita periódica ao lar (aos finais de semana).",
+          "E": "Necessidade de comparecimento a entrevistas de emprego externo."
+        },
+        "gabarito": "C",
+        "comentario": "Art. 120 da LEP. Permissão de saída (com escolta) é para casos excepcionais: falecimento/doença de parente próximo ou necessidade de tratamento médico do próprio preso."
+      },
+      {
+        "id": 15,
+        "disciplina": "Execução Penal (Peso 2)",
+        "assunto": "Remição pelo Estudo",
+        "enunciado": "Para fins de remição pelo estudo, a LEP prevê o abatimento de:",
+        "alternativas": {
+          "A": "1 dia de pena a cada 12 horas de frequência escolar, divididas, no mínimo, em 3 dias.",
+          "B": "1 dia de pena a cada 8 horas de frequência escolar, em um único dia.",
+          "C": "1 dia de pena a cada 24 horas de frequência escolar, divididas em 4 dias.",
+          "D": "2 dias de pena a cada 12 horas de frequência escolar.",
+          "E": "1 dia de pena a cada 3 dias letivos assistidos."
+        },
+        "gabarito": "A",
+        "comentario": "Art. 126, § 1º, I, da LEP. A proporção do estudo é de 1 dia de pena para cada 12 horas de estudo (divididas no mínimo em 3 dias)."
+      },
+      {
+        "id": 16,
+        "disciplina": "Execução Penal (Peso 2)",
+        "assunto": "Penas Restritivas de Direitos",
+        "enunciado": "A execução da pena restritiva de direitos e da multa compete:",
+        "alternativas": {
+          "A": "Exclusivamente ao Ministério Público.",
+          "B": "Ao Juízo da Execução.",
+          "C": "Ao Conselho Penitenciário.",
+          "D": "Ao Diretor do Estabelecimento Penal.",
+          "E": "Ao Tribunal de Justiça local."
+        },
+        "gabarito": "B",
+        "comentario": "Art. 66 da LEP. A competência para a execução, tanto das privativas de liberdade quanto das restritivas e multas, é do Juiz da Execução."
+      },
+      {
+        "id": 17,
+        "disciplina": "Execução Penal (Peso 2)",
+        "assunto": "Deveres do Preso",
+        "enunciado": "Constitui dever do condenado, segundo a LEP, dentre outros:",
+        "alternativas": {
+          "A": "A submissão obrigatória à coleta de material para revista vexatória íntima.",
+          "B": "O pagamento de honorários ao Defensor Público.",
+          "C": "A execução do trabalho, das tarefas e das ordens recebidas.",
+          "D": "A renúncia ao direito de contato com o mundo exterior.",
+          "E": "A dedicação exclusiva a atividades de cunho religioso dentro do cárcere."
+        },
+        "gabarito": "C",
+        "comentario": "Art. 39, inciso V, da LEP. A execução do trabalho é um DEVER do condenado (não é facultativo, embora não possa ser forçado com violência)."
+      },
+      {
+        "id": 18,
+        "disciplina": "Execução Penal (Peso 2)",
+        "assunto": "Direitos do Preso",
+        "enunciado": "A Lei de Execução Penal assegura diversos direitos ao preso. Qual dos listados abaixo é um direito formalmente garantido?",
+        "alternativas": {
+          "A": "Visita íntima diária para presos de bom comportamento.",
+          "B": "Acesso irrestrito a aparelhos celulares nos regimes semiaberto e aberto.",
+          "C": "Alimentação suficiente e vestuário.",
+          "D": "Escolha do companheiro de cela em qualquer regime.",
+          "E": "Uso de roupas civis (não padronizadas) em regime fechado."
+        },
+        "gabarito": "C",
+        "comentario": "Art. 41, I, da LEP. Alimentação suficiente e vestuário é direito básico e inalienável do preso."
+      },
+      {
+        "id": 19,
+        "disciplina": "Execução Penal (Peso 2)",
+        "assunto": "Recompensas",
+        "enunciado": "As recompensas têm em vista o bom comportamento reconhecido e a colaboração com a disciplina. São recompensas previstas na LEP, EXCETO:",
+        "alternativas": {
+          "A": "O elogio.",
+          "B": "A concessão de regalias.",
+          "C": "O abono pecuniário no salário mensal do preso.",
+          "D": "A atribuição de atividades de confiança.",
+          "E": "Não há 'E' porque a lei prevê restritamente apenas as opções A e B."
+        },
+        "gabarito": "C",
+        "comentario": "Art. 56 da LEP. As recompensas são apenas duas: O elogio e a concessão de regalias. Abono financeiro não é uma recompensa legal prevista na lei."
+      },
+      {
+        "id": 20,
+        "disciplina": "Execução Penal (Peso 2)",
+        "assunto": "Patronato",
+        "enunciado": "O Patronato é o órgão da Execução Penal destinado a prestar assistência aos albergados e aos egressos. É correto afirmar que o Patronato pode ser instituído:",
+        "alternativas": {
+          "A": "Exclusivamente pelo Ministério da Justiça.",
+          "B": "Como órgão público ou entidade particular, na forma da lei estadual.",
+          "C": "Apenas no âmbito municipal, sob controle da Defensoria Pública.",
+          "D": "Unicamente como entidade filantrópica sem fins lucrativos.",
+          "E": "Somente dentro da estrutura do Juízo de Execução."
+        },
+        "gabarito": "B",
+        "comentario": "Art. 78 da LEP. O Patronato (público ou particular) é instituído nos Estados para prestar assistência aos albergados e egressos."
+      },
+      {
+        "id": 21,
+        "disciplina": "Legislação Específica (Peso 2)",
+        "assunto": "Estatuto dos Servidores (LCE 122/94)",
+        "enunciado": "Segundo o Estatuto dos Servidores Públicos do Rio Grande do Norte (LCE nº 122/1994), são requisitos básicos para investidura em cargo público, EXCETO:",
+        "alternativas": {
+          "A": "A nacionalidade brasileira.",
+          "B": "O gozo dos direitos políticos.",
+          "C": "A quitação com as obrigações militares e eleitorais.",
+          "D": "A idade mínima de 21 anos.",
+          "E": "A aptidão física e mental."
+        },
+        "gabarito": "D",
+        "comentario": "Art. 8º da LCE 122/94. A idade mínima para investidura é de 18 anos, e não 21 anos."
+      },
+      {
+        "id": 22,
+        "disciplina": "Legislação Específica (Peso 2)",
+        "assunto": "Estatuto dos Servidores (LCE 122/94)",
+        "enunciado": "A posse é o ato expresso de aceitação das atribuições, deveres e responsabilidades inerentes ao cargo público. De acordo com a LCE nº 122/1994, a posse deverá ocorrer no prazo de:",
+        "alternativas": {
+          "A": "15 dias, improrrogáveis, contados da publicação do ato de provimento.",
+          "B": "30 dias, contados da publicação do ato de provimento, podendo ser prorrogado por igual período a requerimento do interessado.",
+          "C": "30 dias, improrrogáveis, sob pena de exoneração.",
+          "D": "15 dias, prorrogáveis por mais 15 dias a critério da administração.",
+          "E": "60 dias, contados da data da homologação do concurso."
+        },
+        "gabarito": "B",
+        "comentario": "Art. 14, § 1º, da LCE 122/94. O prazo para a posse é de 30 dias, prorrogáveis por mais 30 dias a pedido do interessado."
+      },
+      {
+        "id": 23,
+        "disciplina": "Legislação Específica (Peso 2)",
+        "assunto": "Estatuto dos Servidores (LCE 122/94)",
+        "enunciado": "A reinvestidura do servidor estável no cargo anteriormente ocupado, ou no cargo resultante de sua transformação, quando invalidada a sua demissão por decisão administrativa ou judicial, com ressarcimento de todas as vantagens, denomina-se:",
+        "alternativas": {
+          "A": "Recondução.",
+          "B": "Aproveitamento.",
+          "C": "Reintegração.",
+          "D": "Reversão.",
+          "E": "Readaptação."
+        },
+        "gabarito": "C",
+        "comentario": "Art. 29 da LCE 122/94. A palavra-chave da Reintegração é o retorno após a invalidação de uma demissão (seja administrativa ou judicial)."
+      },
+      {
+        "id": 24,
+        "disciplina": "Legislação Específica (Peso 2)",
+        "assunto": "Estatuto dos Servidores (LCE 122/94)",
+        "enunciado": "O retorno à atividade de servidor aposentado por invalidez, quando junta médica oficial declarar insubsistentes os motivos da aposentadoria, é a definição de:",
+        "alternativas": {
+          "A": "Reversão.",
+          "B": "Reintegração.",
+          "C": "Recondução.",
+          "D": "Aproveitamento.",
+          "E": "Readaptação."
+        },
+        "gabarito": "A",
+        "comentario": "Art. 26 da LCE 122/94. A Reversão é o retorno do 'velhinho' (aposentado) quando os motivos da aposentadoria por invalidez cessam."
+      },
+      {
+        "id": 25,
+        "disciplina": "Legislação Específica (Peso 2)",
+        "assunto": "Estatuto dos Servidores (LCE 122/94)",
+        "enunciado": "A vacância do cargo público decorrerá de diversas situações previstas em lei. Assinale a opção que NÃO configura forma de vacância:",
+        "alternativas": {
+          "A": "Exoneração.",
+          "B": "Demissão.",
+          "C": "Aposentadoria.",
+          "D": "Falecimento.",
+          "E": "Remoção."
+        },
+        "gabarito": "E",
+        "comentario": "Art. 34 da LCE 122/94. A remoção é apenas o deslocamento do servidor no âmbito do mesmo quadro (mudança de lotação), não gera vacância do cargo."
+      },
+      {
+        "id": 26,
+        "disciplina": "Legislação Específica (Peso 2)",
+        "assunto": "Estatuto dos Servidores (LCE 122/94)",
+        "enunciado": "Sobre o estágio probatório, a LCE nº 122/1994 estipula que a aptidão e a capacidade do servidor para o desempenho do cargo serão objetos de avaliação. Qual dos fatores abaixo NÃO é expressamente avaliado no estágio probatório?",
+        "alternativas": {
+          "A": "Assiduidade.",
+          "B": "Disciplina.",
+          "C": "Capacidade de iniciativa.",
+          "D": "Titulação acadêmica superior.",
+          "E": "Produtividade."
+        },
+        "gabarito": "D",
+        "comentario": "Art. 22 da LCE 122/94. Os fatores avaliados são: assiduidade, disciplina, capacidade de iniciativa, produtividade e responsabilidade."
+      },
+      {
+        "id": 27,
+        "disciplina": "Legislação Específica (Peso 2)",
+        "assunto": "Estatuto dos Servidores (LCE 122/94)",
+        "enunciado": "No tocante às vantagens pagas aos servidores públicos do RN, constituem indenizações, EXCETO:",
+        "alternativas": {
+          "A": "Diárias.",
+          "B": "Ajuda de custo.",
+          "C": "Transporte.",
+          "D": "Auxílio-moradia.",
+          "E": "Adicional de tempo de serviço."
+        },
+        "gabarito": "E",
+        "comentario": "Art. 62 da LCE 122/94. Adicionais e gratificações são retribuições, não indenizações. Indenizações reparam gastos (diárias, transporte, ajuda de custo, auxílio-moradia)."
+      },
+      {
+        "id": 28,
+        "disciplina": "Legislação Específica (Peso 2)",
+        "assunto": "Estatuto dos Servidores (LCE 122/94)",
+        "enunciado": "A licença para tratamento de saúde, a pedido ou de ofício, será concedida com base em perícia médica. Para licenças que excederem um determinado período ininterrupto, será obrigatória a avaliação por junta médica oficial. Esse prazo é de:",
+        "alternativas": {
+          "A": "15 dias.",
+          "B": "30 dias.",
+          "C": "60 dias.",
+          "D": "90 dias.",
+          "E": "120 dias."
+        },
+        "gabarito": "B",
+        "comentario": "Art. 102, § 1º, da LCE 122/94. Licenças superiores a 30 dias ininterruptos exigem avaliação por junta médica oficial."
+      },
+      {
+        "id": 29,
+        "disciplina": "Direito Penal (Peso 2)",
+        "assunto": "Crimes Contra a Administração Pública",
+        "enunciado": "O funcionário público que apropria-se de dinheiro, valor ou qualquer outro bem móvel, público ou particular, de que tem a posse em razão do cargo, ou o desvia, em proveito próprio ou alheio, comete o crime de:",
+        "alternativas": {
+          "A": "Prevaricação.",
+          "B": "Concussão.",
+          "C": "Corrupção passiva.",
+          "D": "Peculato.",
+          "E": "Emprego irregular de verbas públicas."
+        },
+        "gabarito": "D",
+        "comentario": "Art. 312 do CP. Este é o crime de Peculato-Apropriação ou Peculato-Desvio."
+      },
+      {
+        "id": 30,
+        "disciplina": "Direito Penal (Peso 2)",
+        "assunto": "Crimes Contra a Administração Pública",
+        "enunciado": "O funcionário público que retarda ou deixa de praticar, indevidamente, ato de ofício, ou o pratica contra disposição expressa de lei, para satisfazer interesse ou sentimento pessoal, pratica:",
+        "alternativas": {
+          "A": "Corrupção passiva.",
+          "B": "Prevaricação.",
+          "C": "Condescendência criminosa.",
+          "D": "Advocacia administrativa.",
+          "E": "Tráfico de influência."
+        },
+        "gabarito": "B",
+        "comentario": "Art. 319 do CP. A palavra-chave da prevaricação é a motivação: satisfazer INTERESSE ou SENTIMENTO PESSOAL."
+      },
+      {
+        "id": 31,
+        "disciplina": "Direito Penal (Peso 2)",
+        "assunto": "Crimes Contra a Administração Pública",
+        "enunciado": "Se o funcionário público, por indulgência, deixa de responsabilizar subordinado que cometeu infração no exercício do cargo ou, quando lhe falte competência, não leva o fato ao conhecimento da autoridade competente, comete o crime de:",
+        "alternativas": {
+          "A": "Prevaricação.",
+          "B": "Concussão.",
+          "C": "Condescendência criminosa.",
+          "D": "Falsidade ideológica.",
+          "E": "Favorecimento real."
+        },
+        "gabarito": "C",
+        "comentario": "Art. 320 do CP. A condescendência criminosa é movida por indulgência (dó, pena, compaixão) com o subordinado."
+      },
+      {
+        "id": 32,
+        "disciplina": "Direito Penal (Peso 2)",
+        "assunto": "Crimes Praticados por Particular",
+        "enunciado": "Desacatar funcionário público no exercício da função ou em razão dela gera pena de detenção de seis meses a dois anos, ou multa. Esse crime se configura pela ofensa à dignidade da função pública. Assinale a alternativa em que NÃO há desacato:",
+        "alternativas": {
+          "A": "Proferir xingamentos diretos a um policial em patrulhamento.",
+          "B": "Rasgar uma notificação de trânsito e atirar no rosto do agente autuador.",
+          "C": "Fazer críticas genéricas ao governo estadual nas redes sociais.",
+          "D": "Fazer gestos obscenos para um juiz durante uma audiência.",
+          "E": "Chamar um médico de plantão em um hospital público de 'incompetente' e 'vagabundo' na frente de pacientes."
+        },
+        "gabarito": "C",
+        "comentario": "Art. 331 do CP. A crítica genérica à Administração Pública ou ao governo é exercício da liberdade de expressão e não configura desacato."
+      },
+      {
+        "id": 33,
+        "disciplina": "Direito Penal (Peso 2)",
+        "assunto": "Crimes Praticados por Particular",
+        "enunciado": "Oposto à execução de ato legal, mediante violência ou ameaça a funcionário competente para executá-lo ou a quem lhe esteja prestando auxílio, caracteriza o crime de:",
+        "alternativas": {
+          "A": "Desobediência.",
+          "B": "Resistência.",
+          "C": "Desacato.",
+          "D": "Motim.",
+          "E": "Coação no curso do processo."
+        },
+        "gabarito": "B",
+        "comentario": "Art. 329 do CP. A chave para distinguir Resistência de Desobediência é a presença de VIOLÊNCIA ou AMEAÇA à execução de ato legal."
+      },
+      {
+        "id": 34,
+        "disciplina": "Direito Constitucional (Peso 1)",
+        "assunto": "Direitos e Garantias Fundamentais",
+        "enunciado": "Conforme o Art. 5º da Constituição Federal, conceder-se-á mandado de segurança para proteger direito líquido e certo, não amparado por:",
+        "alternativas": {
+          "A": "Habeas corpus ou ação popular.",
+          "B": "Habeas corpus ou habeas data.",
+          "C": "Mandado de injunção ou ação popular.",
+          "D": "Habeas data ou ação civil pública.",
+          "E": "Ação civil pública ou mandado de injunção."
+        },
+        "gabarito": "B",
+        "comentario": "Art. 5º, inciso LXIX, da CF. O Mandado de Segurança tem caráter residual, protegendo o que não for amparado por Habeas Corpus ou Habeas Data."
+      },
+      {
+        "id": 35,
+        "disciplina": "Direito Constitucional (Peso 1)",
+        "assunto": "Nacionalidade e Extradição",
+        "enunciado": "A respeito da extradição no direito constitucional brasileiro, é correto afirmar que:",
+        "alternativas": {
+          "A": "O brasileiro nato pode ser extraditado em caso de envolvimento comprovado com tráfico ilícito de entorpecentes.",
+          "B": "Nenhum brasileiro será extraditado, salvo o naturalizado, em caso de crime comum, praticado antes da naturalização, ou de comprovado envolvimento em tráfico de drogas.",
+          "C": "O estrangeiro poderá ser extraditado em qualquer hipótese, inclusive por crime político ou de opinião.",
+          "D": "A extradição do brasileiro nato é permitida apenas para o Tribunal Penal Internacional.",
+          "E": "O brasileiro naturalizado goza de proteção absoluta contra a extradição."
+        },
+        "gabarito": "B",
+        "comentario": "Art. 5º, inciso LI, da CF. Brasileiro NATO nunca é extraditado. O naturalizado pode ser extraditado (crime comum ANTES da naturalização, ou tráfico A QUALQUER TEMPO)."
+      },
+      {
+        "id": 36,
+        "disciplina": "Direito Constitucional (Peso 1)",
+        "assunto": "Segurança Pública",
+        "enunciado": "De acordo com o Art. 144 da Constituição Federal, a segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio. O rol dos órgãos de segurança pública inclui expressamente as:",
+        "alternativas": {
+          "A": "Forças Armadas (Marinha, Exército e Aeronáutica).",
+          "B": "Guardas Municipais, como órgão ostensivo estadual.",
+          "C": "Polícias penais federal, estaduais e distrital.",
+          "D": "Defensorias Públicas estaduais e federais.",
+          "E": "Agências de Inteligência (ABIN)."
+        },
+        "gabarito": "C",
+        "comentario": "Art. 144, inciso VI, da CF. A Polícia Penal foi incluída no rol taxativo dos órgãos de segurança pública pela EC nº 104/2019."
+      },
+      {
+        "id": 37,
+        "disciplina": "Direito Constitucional (Peso 1)",
+        "assunto": "Direitos e Garantias Fundamentais",
+        "enunciado": "A Constituição Federal de 1988 estabelece crimes que são imprescritíveis. Dentre as alternativas abaixo, assinale a que contém exclusivamente crimes imprescritíveis:",
+        "alternativas": {
+          "A": "Tráfico de entorpecentes e Terrorismo.",
+          "B": "Racismo e a ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado Democrático.",
+          "C": "Tortura e Crimes Hediondos.",
+          "D": "Homicídio qualificado e Estupro.",
+          "E": "Racismo e Tortura."
+        },
+        "gabarito": "B",
+        "comentario": "Art. 5º, incisos XLII e XLIV, da CF. Macete: Ação de Graça (Grupos Armados e Racismo) = Imprescritíveis. 3TH (Tortura, Terrorismo, Tráfico, Hediondos) = Inafiançáveis e Insuscetíveis de graça/anistia."
+      },
+      {
+        "id": 38,
+        "disciplina": "Direito Constitucional (Peso 1)",
+        "assunto": "Direitos e Garantias Fundamentais",
+        "enunciado": "É livre a locomoção no território nacional em tempo de paz, podendo qualquer pessoa, nos termos da lei, nele entrar, permanecer ou dele sair com seus bens. Qualquer cidadão que sofrer ou se achar ameaçado de sofrer violência ou coação em sua liberdade de locomoção, por ilegalidade ou abuso de poder, poderá se valer do(a):",
+        "alternativas": {
+          "A": "Habeas data.",
+          "B": "Mandado de segurança.",
+          "C": "Ação popular.",
+          "D": "Mandado de injunção.",
+          "E": "Habeas corpus."
+        },
+        "gabarito": "E",
+        "comentario": "Art. 5º, inciso LXVIII, da CF. O remédio constitucional para proteger o direito de ir e vir (liberdade de locomoção) é o Habeas Corpus."
+      },
+      {
+        "id": 39,
+        "disciplina": "Legislação Específica (Peso 2)",
+        "assunto": "Estatuto dos Servidores (LCE 122/94)",
+        "enunciado": "A ação disciplinar prescreverá em determinados prazos, dependendo da gravidade da penalidade aplicada. Segundo a LCE nº 122/1994, a ação disciplinar prescreve em 5 (cinco) anos quanto às infrações puníveis com:",
+        "alternativas": {
+          "A": "Advertência.",
+          "B": "Suspensão.",
+          "C": "Repreensão verbal.",
+          "D": "Demissão, cassação de aposentadoria ou disponibilidade e destituição de cargo em comissão.",
+          "E": "Multa disciplinar."
+        },
+        "gabarito": "D",
+        "comentario": "Art. 159, inciso I, da LCE 122/94. O prazo de prescrição máximo de 5 anos é reservado para as punições mais graves: demissão, cassação de aposentadoria/disponibilidade e destituição."
+      },
+      {
+        "id": 40,
+        "disciplina": "Direito Processual Penal (Peso 2)",
+        "assunto": "Inquérito Policial",
+        "enunciado": "A respeito do Inquérito Policial, procedimento de natureza administrativa e inquisitiva, assinale a afirmativa correta de acordo com o Código de Processo Penal:",
+        "alternativas": {
+          "A": "É indispensável, não podendo o Ministério Público oferecer denúncia sem que ele tenha sido instaurado e concluído.",
+          "B": "A autoridade policial poderá mandar arquivar os autos do inquérito sempre que não encontrar indícios suficientes de autoria.",
+          "C": "É público em toda a sua tramitação, visando garantir a transparência dos atos da Polícia Judiciária.",
+          "D": "O ofendido, ou seu representante legal, e o indiciado poderão requerer qualquer diligência, que será realizada, ou não, a juízo da autoridade.",
+          "E": "O inquérito, nos crimes em que a ação pública depender de representação, poderá ser iniciado independentemente desta."
+        },
+        "gabarito": "D",
+        "comentario": "Art. 14 do CPP. Diligências podem ser requeridas, mas a autoridade policial não é obrigada a aceitá-las. Delegado NÃO pode arquivar inquérito (Art. 17). O Inquérito é dispensável e sigiloso."
+      },
+      {
+        "id": 41,
+        "disciplina": "Execução Penal (Peso 2)",
+        "assunto": "Faltas Disciplinares",
+        "enunciado": "Segundo a Lei nº 7.210/1984 (Lei de Execução Penal), constitui falta grave a conduta do condenado à pena privativa de liberdade que:",
+        "alternativas": {
+          "A": "Descumprir as datas estipuladas para a devolução de livros da biblioteca.",
+          "B": "Reclamar formalmente, sem justificativa, das condições da alimentação prisional.",
+          "C": "Apresentar-se com o uniforme despadronizado durante o horário de banho de sol.",
+          "D": "Tiver em sua posse, utilizar ou fornecer aparelho telefônico que permita a comunicação com outros presos ou com o ambiente externo.",
+          "E": "Deixar de participar voluntariamente das atividades laborais propostas."
+        },
+        "gabarito": "D",
+        "comentario": "Art. 50, inciso VII, da LEP. Faltas graves são muito cobradas. Possuir ou utilizar celular é falta grave."
+      },
+      {
+        "id": 42,
+        "disciplina": "Execução Penal (Peso 2)",
+        "assunto": "Trabalho do Preso",
+        "enunciado": "Em relação ao trabalho do preso, conforme a Lei de Execução Penal, assinale a alternativa correta:",
+        "alternativas": {
+          "A": "O trabalho do preso está sujeito ao regime da Consolidação das Leis do Trabalho (CLT).",
+          "B": "A jornada normal de trabalho não será inferior a 6 nem superior a 8 horas, com descanso nos domingos e feriados.",
+          "C": "O trabalho externo é admissível para os presos em regime fechado, exclusivamente em serviços privados.",
+          "D": "A remuneração do preso não poderá ser inferior a um salário mínimo vigente.",
+          "E": "O trabalho é opcional para o condenado à pena privativa de liberdade, dependendo de sua vontade expressa."
+        },
+        "gabarito": "B",
+        "comentario": "Art. 33 da LEP. O trabalho NÃO está sujeito à CLT. A remuneração não pode ser inferior a 3/4 do salário mínimo."
+      }
+    ],
+    "links": [
+      {
+        "id": 1,
+        "titulo": "Lei de Execução Penal (LEP) - Lei 7.210/84",
+        "url": "http://www.planalto.gov.br/ccivil_03/leis/l7210.htm"
+      },
+      {
+        "id": 2,
+        "titulo": "Constituição Federal - Art. 5º",
+        "url": "http://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "videos": [
+      {
+        "id": 1,
+        "titulo": "Resumão LEP - Faltas Disciplinares",
+        "url": "https://www.youtube.com/watch?v=Nn1wz672H7g"
+      }
+    ]
+  }
+}
