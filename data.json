@@ -630,6 +630,306 @@
         },
         "gabarito": "B",
         "comentario": "Art. 33 da LEP. O trabalho NÃO está sujeito à CLT. A remuneração não pode ser inferior a 3/4 do salário mínimo."
+      },
+      {
+        "id": 43,
+        "disciplina": "Informática",
+        "assunto": "Segurança da Informação (Malwares)",
+        "enunciado": "Um determinado tipo de código malicioso torna inacessíveis os dados armazenados em um equipamento, geralmente usando criptografia, e exige pagamento de resgate para restabelecer o acesso. Esse malware é conhecido como:",
+        "alternativas": {
+          "A": "Spyware.",
+          "B": "Keylogger.",
+          "C": "Ransomware.",
+          "D": "Adware.",
+          "E": "Worm."
+        },
+        "gabarito": "C",
+        "comentario": "Ransomware é o 'sequestrador de dados'. Ele criptografa arquivos e cobra resgate (geralmente em criptomoedas). Muito cobrado em carreiras policiais."
+      },
+      {
+        "id": 44,
+        "disciplina": "Informática",
+        "assunto": "Redes de Computadores",
+        "enunciado": "A rede de computadores privada que assenta sobre a suíte de protocolos da Internet (TCP/IP), com uso restrito por uma organização e seus colaboradores, visando o compartilhamento seguro de informações internas, é denominada:",
+        "alternativas": {
+          "A": "Internet.",
+          "B": "Intranet.",
+          "C": "Extranet.",
+          "D": "Ethernet.",
+          "E": "Darknet."
+        },
+        "gabarito": "B",
+        "comentario": "A Intranet usa as mesmas tecnologias da Internet, mas é restrita (fechada) aos funcionários de uma organização."
+      },
+      {
+        "id": 45,
+        "disciplina": "Informática",
+        "assunto": "Correio Eletrônico",
+        "enunciado": "Ao enviar uma mensagem de e-mail, o usuário deseja que alguns destinatários recebam a mensagem sem que os demais percebam. Para isso, os endereços desses destinatários ocultos devem ser inseridos no campo:",
+        "alternativas": {
+          "A": "Para (To).",
+          "B": "CC (Com Cópia).",
+          "C": "Anexo.",
+          "D": "Assunto.",
+          "E": "CCO (Com Cópia Oculta)."
+        },
+        "gabarito": "E",
+        "comentario": "CCO (Cópia Oculta) ou BCC (Blind Carbon Copy). Quem está no CCO não é visto por nenhum outro destinatário da mensagem."
+      },
+      {
+        "id": 46,
+        "disciplina": "Informática",
+        "assunto": "Segurança da Informação",
+        "enunciado": "O tipo de ataque baseado em engenharia social que consiste na tentativa de adquirir dados pessoais, financeiros ou senhas, fazendo-se passar por uma entidade confiável em uma comunicação eletrônica (como um e-mail falso de banco), é o:",
+        "alternativas": {
+          "A": "Defacement.",
+          "B": "Spoofing.",
+          "C": "Phishing.",
+          "D": "DDoS.",
+          "E": "Sniffing."
+        },
+        "gabarito": "C",
+        "comentario": "Phishing lembra 'pescaria'. O criminoso joga uma isca (e-mail ou site falso) para 'pescar' as senhas e dados da vítima."
+      },
+      {
+        "id": 47,
+        "disciplina": "Informática",
+        "assunto": "Segurança da Informação (Redes)",
+        "enunciado": "Um recurso essencial para a segurança de redes corporativas atua regulando o tráfego de dados entre a rede interna (confiável) e a rede externa (Internet). Ele analisa os pacotes de dados e bloqueia acessos não autorizados com base em regras preestabelecidas. Trata-se do:",
+        "alternativas": {
+          "A": "Firewall.",
+          "B": "Antivírus.",
+          "C": "Switch.",
+          "D": "Roteador.",
+          "E": "Navegador."
+        },
+        "gabarito": "A",
+        "comentario": "Firewall é a 'parede de fogo' que atua como porteiro, filtrando o que entra e o que sai da rede corporativa."
+      },
+      {
+        "id": 48,
+        "disciplina": "Informática",
+        "assunto": "Navegadores de Internet",
+        "enunciado": "O modo de Navegação Anônima (ou InPrivate) disponível nos principais navegadores web possui a finalidade de:",
+        "alternativas": {
+          "A": "Ocultar a navegação do provedor de acesso à Internet e do empregador.",
+          "B": "Não salvar o histórico de navegação, cookies e dados de formulários no computador local.",
+          "C": "Impedir ataques de ransomware durante o download de arquivos.",
+          "D": "Criptografar o tráfego de rede ponto a ponto.",
+          "E": "Alterar o endereço IP público da máquina do usuário."
+        },
+        "gabarito": "B",
+        "comentario": "A navegação anônima protege apenas localmente (não deixa rastros no PC). Ela NÃO oculta a navegação do provedor, do patrão ou dos sites visitados."
+      },
+      {
+        "id": 49,
+        "disciplina": "Informática",
+        "assunto": "Segurança da Informação (VPN)",
+        "enunciado": "A tecnologia que permite estabelecer uma conexão segura e criptografada entre o computador do usuário e a rede corporativa da empresa, trafegando dados de forma protegida através de uma rede pública como a Internet, é conhecida pela sigla:",
+        "alternativas": {
+          "A": "VLAN.",
+          "B": "FTP.",
+          "C": "VPN.",
+          "D": "SMTP.",
+          "E": "DHCP."
+        },
+        "gabarito": "C",
+        "comentario": "VPN (Virtual Private Network). Cria um 'túnel' criptografado pela Internet, muito usado para acesso remoto (Home Office)."
+      },
+      {
+        "id": 50,
+        "disciplina": "Informática",
+        "assunto": "Planilhas Eletrônicas",
+        "enunciado": "No Microsoft Excel e no LibreOffice Calc, para criar uma referência absoluta a uma célula (ou seja, 'travar' a célula para que ela não mude quando a fórmula for arrastada para outras linhas ou colunas), deve-se utilizar o caractere:",
+        "alternativas": {
+          "A": "!",
+          "B": "#",
+          "C": "@",
+          "D": "&",
+          "E": "$"
+        },
+        "gabarito": "E",
+        "comentario": "O cifrão ($) trava a referência. Exemplo: $A$1 trava tanto a coluna A quanto a linha 1 nas operações de análise de dados."
+      },
+      {
+        "id": 51,
+        "disciplina": "Informática",
+        "assunto": "Malwares (Worm vs Vírus)",
+        "enunciado": "Diferentemente do vírus tradicional, este tipo de malware é um programa independente, com capacidade de se autopropagar através de redes, explorando vulnerabilidades e enviando cópias de si mesmo, sem a necessidade de ser anexado a um arquivo hospedeiro. Trata-se do:",
+        "alternativas": {
+          "A": "Trojan.",
+          "B": "Worm.",
+          "C": "Spyware.",
+          "D": "Rootkit.",
+          "E": "Pharming."
+        },
+        "gabarito": "B",
+        "comentario": "O Worm (Verme) não precisa de hospedeiro. Ele se replica automaticamente pelas redes, consumindo recursos e banda."
+      },
+      {
+        "id": 52,
+        "disciplina": "Informática",
+        "assunto": "Computação em Nuvem",
+        "enunciado": "O modelo de serviço em nuvem no qual um aplicativo completo é oferecido ao usuário final pela internet, gerenciado por um provedor, como é o caso do Google Workspace ou do Microsoft 365, é denominado:",
+        "alternativas": {
+          "A": "IaaS (Infraestrutura como Serviço).",
+          "B": "PaaS (Plataforma como Serviço).",
+          "C": "SaaS (Software como Serviço).",
+          "D": "DaaS (Desktop como Serviço).",
+          "E": "BaaS (Backup como Serviço)."
+        },
+        "gabarito": "C",
+        "comentario": "SaaS (Software as a Service) entrega a aplicação pronta via navegador. O usuário só consome (ex: Gmail, Looker Studio, etc)."
+      },
+      {
+        "id": 53,
+        "disciplina": "Informática",
+        "assunto": "Sistema Operacional Windows",
+        "enunciado": "No ambiente Microsoft Windows 10/11, qual combinação de teclas de atalho o usuário deve utilizar para bloquear imediatamente a tela do computador (lock screen), exigindo a senha para retornar ao uso?",
+        "alternativas": {
+          "A": "Alt + F4",
+          "B": "Ctrl + Shift + Esc",
+          "C": "Tecla Windows + D",
+          "D": "Tecla Windows + L",
+          "E": "Ctrl + Alt + Del"
+        },
+        "gabarito": "D",
+        "comentario": "Windows + L (L de Lock/Bloquear). Atalho fundamental de segurança no dia a dia operacional."
+      },
+      {
+        "id": 54,
+        "disciplina": "Informática",
+        "assunto": "Segurança da Informação",
+        "enunciado": "A Assinatura Digital é um mecanismo que utiliza criptografia assimétrica. Ela garante diversos princípios da segurança da informação, EXCETO a:",
+        "alternativas": {
+          "A": "Autenticidade.",
+          "B": "Integridade.",
+          "C": "Confidencialidade.",
+          "D": "Não repúdio (Irretratabilidade).",
+          "E": "Nenhuma das anteriores."
+        },
+        "gabarito": "C",
+        "comentario": "Pegadinha clássica! Assinatura digital NÃO garante confidencialidade (sigilo). Qualquer um pode ler um documento assinado; a assinatura só prova QUEM fez (Autenticidade) e que NÃO foi alterado (Integridade)."
+      },
+      {
+        "id": 55,
+        "disciplina": "Informática",
+        "assunto": "Backup de Dados",
+        "enunciado": "O tipo de backup que copia apenas os arquivos que foram criados ou modificados desde o último backup realizado (seja ele normal ou de outro tipo), limpando o atributo de arquivamento para marcar que foram copiados, é o backup:",
+        "alternativas": {
+          "A": "Normal (Global).",
+          "B": "Incremental.",
+          "C": "Diferencial.",
+          "D": "De cópia.",
+          "E": "Espelho."
+        },
+        "gabarito": "B",
+        "comentario": "O backup Incremental copia apenas as alterações feitas desde o último backup (de qualquer tipo). É mais rápido para fazer e mais demorado para restaurar."
+      },
+      {
+        "id": 56,
+        "disciplina": "Informática",
+        "assunto": "Protocolos de Rede",
+        "enunciado": "O protocolo utilizado para transferência de páginas web que opera com uma camada adicional de segurança, utilizando criptografia SSL ou TLS (normalmente na porta 443), é o:",
+        "alternativas": {
+          "A": "HTTP.",
+          "B": "FTP.",
+          "C": "SMTP.",
+          "D": "HTTPS.",
+          "E": "Telnet."
+        },
+        "gabarito": "D",
+        "comentario": "O S no final de HTTPS significa 'Secure'. Ele garante que a comunicação entre o navegador e o servidor seja criptografada."
+      },
+      {
+        "id": 57,
+        "disciplina": "Informática",
+        "assunto": "Sistema Operacional Linux",
+        "enunciado": "Em distribuições do sistema operacional Linux, qual comando é comumente utilizado antes de outro comando para executá-lo com privilégios de superusuário (administrador / root)?",
+        "alternativas": {
+          "A": "pwd",
+          "B": "chmod",
+          "C": "sudo",
+          "D": "grep",
+          "E": "mkdir"
+        },
+        "gabarito": "C",
+        "comentario": "O comando 'sudo' (SuperUser DO) permite que um usuário comum execute comandos administrativos de forma temporária e segura."
+      },
+      {
+        "id": 58,
+        "disciplina": "Informática",
+        "assunto": "Hardware e Armazenamento",
+        "enunciado": "Sobre os dispositivos de armazenamento, assinale a alternativa que apresenta a principal vantagem do SSD (Solid State Drive) em comparação ao tradicional Disco Rígido (HD):",
+        "alternativas": {
+          "A": "Possui discos magnéticos mais duráveis contra arranhões físicos.",
+          "B": "Tem menor custo financeiro por Terabyte (TB) de armazenamento.",
+          "C": "Por utilizar memória flash e não possuir partes móveis, possui tempo de leitura e gravação consideravelmente mais rápido.",
+          "D": "É invulnerável à ação de vírus e ransomwares devido à sua estrutura física.",
+          "E": "Depende exclusivamente da memória RAM para armazenar dados permanentemente."
+        },
+        "gabarito": "C",
+        "comentario": "SSDs não possuem agulhas ou discos giratórios. A ausência de partes móveis os torna muito mais rápidos e menos suscetíveis a falhas por impactos."
+      },
+      {
+        "id": 59,
+        "disciplina": "Informática",
+        "assunto": "Editores de Texto (Word)",
+        "enunciado": "No Microsoft Word, a ferramenta 'Pincel de Formatação' (ícone de um pincel) é utilizada para:",
+        "alternativas": {
+          "A": "Destacar o texto com cor de fundo amarela, semelhante a um marca-texto.",
+          "B": "Remover toda a formatação de um parágrafo selecionado.",
+          "C": "Inserir marcas d'água no plano de fundo do documento.",
+          "D": "Copiar a formatação (fonte, cor, tamanho) de um local e aplicá-la em outro trecho de texto.",
+          "E": "Corrigir automaticamente erros ortográficos do texto sublinhado."
+        },
+        "gabarito": "D",
+        "comentario": "O pincel não copia o texto, copia apenas a 'maquiagem' (formatação) para padronizar o documento rapidamente."
+      },
+      {
+        "id": 60,
+        "disciplina": "Informática",
+        "assunto": "Redes de Computadores",
+        "enunciado": "A rede que funciona como uma extensão da Intranet de uma organização, permitindo que fornecedores, parceiros comerciais ou clientes acessem parte restrita das informações corporativas através da Internet, é a:",
+        "alternativas": {
+          "A": "Ethernet.",
+          "B": "Extranet.",
+          "C": "Dark Web.",
+          "D": "Intranet local.",
+          "E": "WPAN."
+        },
+        "gabarito": "B",
+        "comentario": "Extranet é a 'porta dos fundos' da Intranet, aberta propositalmente para parceiros ou filiais trabalharem integrados."
+      },
+      {
+        "id": 61,
+        "disciplina": "Informática",
+        "assunto": "Malwares (Spywares)",
+        "enunciado": "Qual o nome dado à classe específica de malware desenvolvida para monitorar e registrar secretamente todas as teclas pressionadas pelo usuário no teclado do computador, visando capturar senhas e credenciais bancárias?",
+        "alternativas": {
+          "A": "Ransomware.",
+          "B": "Worm.",
+          "C": "Botnet.",
+          "D": "Keylogger.",
+          "E": "Backdoor."
+        },
+        "gabarito": "D",
+        "comentario": "Keylogger (Key = Chave/Tecla, Logger = Registrador). É um tipo de spyware altamente nocivo."
+      },
+      {
+        "id": 62,
+        "disciplina": "Informática",
+        "assunto": "Sistema Operacional Windows",
+        "enunciado": "Para abrir diretamente o Gerenciador de Tarefas no Windows, permitindo verificar os processos em execução e o desempenho da máquina (CPU, RAM), o usuário pode utilizar o atalho:",
+        "alternativas": {
+          "A": "Windows + Tab",
+          "B": "Alt + F4",
+          "C": "Ctrl + Shift + Esc",
+          "D": "Ctrl + Alt + Del",
+          "E": "Windows + X"
+        },
+        "gabarito": "C",
+        "comentario": "Ctrl + Shift + Esc abre o Gerenciador DIRETAMENTE. (Ctrl+Alt+Del abre uma tela de segurança intermediária)."
       }
     ],
     "links": [
