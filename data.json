@@ -633,7 +633,7 @@
       },
       {
         "id": 43,
-        "disciplina": "Informática",
+        "disciplina": "Informática (Peso 1)",
         "assunto": "Segurança da Informação (Malwares)",
         "enunciado": "Um determinado tipo de código malicioso torna inacessíveis os dados armazenados em um equipamento, geralmente usando criptografia, e exige pagamento de resgate para restabelecer o acesso. Esse malware é conhecido como:",
         "alternativas": {
@@ -648,7 +648,7 @@
       },
       {
         "id": 44,
-        "disciplina": "Informática",
+        "disciplina": "Informática (Peso 1)",
         "assunto": "Redes de Computadores",
         "enunciado": "A rede de computadores privada que assenta sobre a suíte de protocolos da Internet (TCP/IP), com uso restrito por uma organização e seus colaboradores, visando o compartilhamento seguro de informações internas, é denominada:",
         "alternativas": {
@@ -663,7 +663,7 @@
       },
       {
         "id": 45,
-        "disciplina": "Informática",
+        "disciplina": "Informática (Peso 1)",
         "assunto": "Correio Eletrônico",
         "enunciado": "Ao enviar uma mensagem de e-mail, o usuário deseja que alguns destinatários recebam a mensagem sem que os demais percebam. Para isso, os endereços desses destinatários ocultos devem ser inseridos no campo:",
         "alternativas": {
@@ -678,7 +678,7 @@
       },
       {
         "id": 46,
-        "disciplina": "Informática",
+        "disciplina": "Informática (Peso 1)",
         "assunto": "Segurança da Informação",
         "enunciado": "O tipo de ataque baseado em engenharia social que consiste na tentativa de adquirir dados pessoais, financeiros ou senhas, fazendo-se passar por uma entidade confiável em uma comunicação eletrônica (como um e-mail falso de banco), é o:",
         "alternativas": {
@@ -693,7 +693,7 @@
       },
       {
         "id": 47,
-        "disciplina": "Informática",
+        "disciplina": "Informática (Peso 1)",
         "assunto": "Segurança da Informação (Redes)",
         "enunciado": "Um recurso essencial para a segurança de redes corporativas atua regulando o tráfego de dados entre a rede interna (confiável) e a rede externa (Internet). Ele analisa os pacotes de dados e bloqueia acessos não autorizados com base em regras preestabelecidas. Trata-se do:",
         "alternativas": {
@@ -708,7 +708,7 @@
       },
       {
         "id": 48,
-        "disciplina": "Informática",
+        "disciplina": "Informática (Peso 1)",
         "assunto": "Navegadores de Internet",
         "enunciado": "O modo de Navegação Anônima (ou InPrivate) disponível nos principais navegadores web possui a finalidade de:",
         "alternativas": {
@@ -723,7 +723,7 @@
       },
       {
         "id": 49,
-        "disciplina": "Informática",
+        "disciplina": "Informática (Peso 1)",
         "assunto": "Segurança da Informação (VPN)",
         "enunciado": "A tecnologia que permite estabelecer uma conexão segura e criptografada entre o computador do usuário e a rede corporativa da empresa, trafegando dados de forma protegida através de uma rede pública como a Internet, é conhecida pela sigla:",
         "alternativas": {
@@ -738,7 +738,7 @@
       },
       {
         "id": 50,
-        "disciplina": "Informática",
+        "disciplina": "Informática (Peso 1)",
         "assunto": "Planilhas Eletrônicas",
         "enunciado": "No Microsoft Excel e no LibreOffice Calc, para criar uma referência absoluta a uma célula (ou seja, 'travar' a célula para que ela não mude quando a fórmula for arrastada para outras linhas ou colunas), deve-se utilizar o caractere:",
         "alternativas": {
@@ -753,7 +753,7 @@
       },
       {
         "id": 51,
-        "disciplina": "Informática",
+        "disciplina": "Informática (Peso 1)",
         "assunto": "Malwares (Worm vs Vírus)",
         "enunciado": "Diferentemente do vírus tradicional, este tipo de malware é um programa independente, com capacidade de se autopropagar através de redes, explorando vulnerabilidades e enviando cópias de si mesmo, sem a necessidade de ser anexado a um arquivo hospedeiro. Trata-se do:",
         "alternativas": {
@@ -768,7 +768,7 @@
       },
       {
         "id": 52,
-        "disciplina": "Informática",
+        "disciplina": "Informática (Peso 1)",
         "assunto": "Computação em Nuvem",
         "enunciado": "O modelo de serviço em nuvem no qual um aplicativo completo é oferecido ao usuário final pela internet, gerenciado por um provedor, como é o caso do Google Workspace ou do Microsoft 365, é denominado:",
         "alternativas": {
@@ -783,7 +783,7 @@
       },
       {
         "id": 53,
-        "disciplina": "Informática",
+        "disciplina": "Informática (Peso 1)",
         "assunto": "Sistema Operacional Windows",
         "enunciado": "No ambiente Microsoft Windows 10/11, qual combinação de teclas de atalho o usuário deve utilizar para bloquear imediatamente a tela do computador (lock screen), exigindo a senha para retornar ao uso?",
         "alternativas": {
@@ -798,7 +798,7 @@
       },
       {
         "id": 54,
-        "disciplina": "Informática",
+        "disciplina": "Informática (Peso 1)",
         "assunto": "Segurança da Informação",
         "enunciado": "A Assinatura Digital é um mecanismo que utiliza criptografia assimétrica. Ela garante diversos princípios da segurança da informação, EXCETO a:",
         "alternativas": {
@@ -813,7 +813,7 @@
       },
       {
         "id": 55,
-        "disciplina": "Informática",
+        "disciplina": "Informática (Peso 1)",
         "assunto": "Backup de Dados",
         "enunciado": "O tipo de backup que copia apenas os arquivos que foram criados ou modificados desde o último backup realizado (seja ele normal ou de outro tipo), limpando o atributo de arquivamento para marcar que foram copiados, é o backup:",
         "alternativas": {
@@ -828,7 +828,7 @@
       },
       {
         "id": 56,
-        "disciplina": "Informática",
+        "disciplina": "Informática (Peso 1)",
         "assunto": "Protocolos de Rede",
         "enunciado": "O protocolo utilizado para transferência de páginas web que opera com uma camada adicional de segurança, utilizando criptografia SSL ou TLS (normalmente na porta 443), é o:",
         "alternativas": {
@@ -843,7 +843,7 @@
       },
       {
         "id": 57,
-        "disciplina": "Informática",
+        "disciplina": "Informática (Peso 1)",
         "assunto": "Sistema Operacional Linux",
         "enunciado": "Em distribuições do sistema operacional Linux, qual comando é comumente utilizado antes de outro comando para executá-lo com privilégios de superusuário (administrador / root)?",
         "alternativas": {
@@ -858,7 +858,7 @@
       },
       {
         "id": 58,
-        "disciplina": "Informática",
+        "disciplina": "Informática (Peso 1)",
         "assunto": "Hardware e Armazenamento",
         "enunciado": "Sobre os dispositivos de armazenamento, assinale a alternativa que apresenta a principal vantagem do SSD (Solid State Drive) em comparação ao tradicional Disco Rígido (HD):",
         "alternativas": {
@@ -873,7 +873,7 @@
       },
       {
         "id": 59,
-        "disciplina": "Informática",
+        "disciplina": "Informática (Peso 1)",
         "assunto": "Editores de Texto (Word)",
         "enunciado": "No Microsoft Word, a ferramenta 'Pincel de Formatação' (ícone de um pincel) é utilizada para:",
         "alternativas": {
@@ -888,7 +888,7 @@
       },
       {
         "id": 60,
-        "disciplina": "Informática",
+        "disciplina": "Informática (Peso 1)",
         "assunto": "Redes de Computadores",
         "enunciado": "A rede que funciona como uma extensão da Intranet de uma organização, permitindo que fornecedores, parceiros comerciais ou clientes acessem parte restrita das informações corporativas através da Internet, é a:",
         "alternativas": {
@@ -903,7 +903,7 @@
       },
       {
         "id": 61,
-        "disciplina": "Informática",
+        "disciplina": "Informática (Peso 1)",
         "assunto": "Malwares (Spywares)",
         "enunciado": "Qual o nome dado à classe específica de malware desenvolvida para monitorar e registrar secretamente todas as teclas pressionadas pelo usuário no teclado do computador, visando capturar senhas e credenciais bancárias?",
         "alternativas": {
@@ -918,7 +918,7 @@
       },
       {
         "id": 62,
-        "disciplina": "Informática",
+        "disciplina": "Informática (Peso 1)",
         "assunto": "Sistema Operacional Windows",
         "enunciado": "Para abrir diretamente o Gerenciador de Tarefas no Windows, permitindo verificar os processos em execução e o desempenho da máquina (CPU, RAM), o usuário pode utilizar o atalho:",
         "alternativas": {
