@@ -1,6 +1,6 @@
 // Estado Global
 const state = {
-  db: null,              // Dados completos carregados do JSON
+  db: null,              // Dados completos combinados
   currentConcurso: null, // ID do concurso atual (ex: 'pp_rn')
   questoes: [],
   links: [],
@@ -32,17 +32,56 @@ async function init() {
   await loadData();
 }
 
-// Carregar Dados do JSON
+// Carregar Múltiplos Arquivos JSON
 async function loadData() {
   try {
-    console.log("Iniciando fetch do data.json...");
-    const response = await fetch('data.json');
-    if (!response.ok) throw new Error("Erro na rede ao buscar data.json: " + response.status);
-    state.db = await response.json();
-    console.log("Dados carregados com sucesso:", state.db);
+    console.log("Iniciando fetch dos dados fatiados...");
+
+    // 1. Lista de arquivos JSON que vamos buscar do GitHub/Vercel
+    const arquivosQuestoes = [
+      'db_execucao_penal.json',
+      'db_legislacao.json',
+      'db_penal.json',
+      'db_constitucional.json',
+      'db_processo_penal.json',
+      'db_informatica.json',
+      'db_portugues.json'
+    ];
+
+    // 2. Busca todas as questões simultaneamente (se o arquivo não existir, retorna array vazio para não quebrar)
+    const questoesPromises = arquivosQuestoes.map(arquivo => 
+      fetch(arquivo).then(res => res.ok ? res.json() : []).catch(() => [])
+    );
+
+    // 3. Busca links e vídeos separados
+    const linksPromise = fetch('db_links.json').then(res => res.ok ? res.json() : []).catch(() => []);
+    const videosPromise = fetch('db_videos.json').then(res => res.ok ? res.json() : []).catch(() => []);
+
+    // 4. Espera a nuvem responder tudo
+    const resultadosQuestoes = await Promise.all(questoesPromises);
+    const dadosLinks = await linksPromise;
+    const dadosVideos = await videosPromise;
+
+    // 5. Junta todas as questões de todos os arquivos em uma única lista
+    let todasAsQuestoes = [];
+    resultadosQuestoes.forEach(blocoMateria => {
+      if (Array.isArray(blocoMateria)) {
+        todasAsQuestoes = todasAsQuestoes.concat(blocoMateria);
+      }
+    });
+
+    // 6. Monta o estado final simulando a estrutura original para o app rodar liso
+    state.db = {
+      'pp_rn': {
+        questoes: todasAsQuestoes,
+        links: dadosLinks,
+        videos: dadosVideos
+      }
+    };
+
+    console.log("Dados multi-arquivos carregados e combinados com sucesso!");
   } catch (error) {
-    console.error("Erro ao carregar data.json:", error);
-    alert("Não foi possível carregar os dados. Verifique o console para mais detalhes.");
+    console.error("Erro ao carregar os dados:", error);
   }
 }
 
@@ -69,13 +108,11 @@ function setupLayers() {
 
 function openStudyPanel(concursoId, concursoName) {
   try {
-    console.log(`Abrindo painel para: ${concursoId}`);
     if (!state.db || !state.db[concursoId]) {
-      alert("Dados não encontrados para este concurso.");
+      alert("Aguarde um momento, os dados estão sendo carregados.");
       return;
     }
 
-    // Setar estado atual
     state.currentConcurso = concursoId;
     const data = state.db[concursoId];
     state.questoes = data.questoes || [];
@@ -83,27 +120,22 @@ function openStudyPanel(concursoId, concursoName) {
     state.videos = data.videos || [];
     state.score = { correct: 0, wrong: 0 };
 
-    // Atualizar UI
     studyTitle.textContent = concursoName;
     scoreCorrectEl.textContent = '0';
     scoreWrongEl.textContent = '0';
     
-    // Reseta abas (força voltar pra aba Questões ao abrir um concurso novo)
     navItems.forEach(nav => nav.classList.remove('active'));
     tabContents.forEach(tab => tab.classList.remove('active'));
     document.querySelector('[data-target="tab-questoes"]').classList.add('active');
     document.getElementById('tab-questoes').classList.add('active');
 
-    // Renderizar Conteúdo
     renderFilters();
     renderQuestoes('all');
     renderLinks();
     renderVideos();
 
-    // Transição de Camada
     layerHome.classList.remove('active');
     layerStudy.classList.add('active');
-    console.log("Painel de estudos aberto com sucesso e tela avançada.");
   } catch (error) {
     console.error("Erro ao abrir o painel de estudos:", error);
   }
@@ -154,7 +186,7 @@ function renderQuestoes(filter) {
   }
 
   if (filtered.length === 0) {
-    questoesContainer.innerHTML = '<p style="text-align:center; color: var(--text-muted); margin-top: 2rem;">Nenhuma questão encontrada.</p>';
+    questoesContainer.innerHTML = '<p style="text-align:center; color: var(--text-muted); margin-top: 2rem;">Nenhuma questão encontrada para este filtro.</p>';
     return;
   }
 
@@ -162,7 +194,6 @@ function renderQuestoes(filter) {
     const card = document.createElement('div');
     card.className = 'card questao-card';
     
-    // Agora 'alternativas' é um objeto. Usamos Object.keys para iterar.
     let alternativasHtml = '';
     if (q.alternativas && typeof q.alternativas === 'object' && !Array.isArray(q.alternativas)) {
       alternativasHtml = Object.keys(q.alternativas).map(key => {
@@ -174,7 +205,6 @@ function renderQuestoes(filter) {
         `;
       }).join('');
     } else if (Array.isArray(q.alternativas)) {
-      // Fallback caso ainda existam questões no formato antigo (array)
       alternativasHtml = q.alternativas.map(alt => `
         <button class="btn-alt" data-val="${alt}">
           ${alt}
@@ -205,7 +235,6 @@ function renderQuestoes(filter) {
         btns.forEach(b => b.disabled = true);
         
         const selected = btn.getAttribute('data-val');
-        // Usar q.gabarito em vez de q.resposta conforme novo data.json (com fallback)
         const isCorrect = selected === (q.gabarito || q.resposta);
 
         btn.classList.add('selected');
@@ -275,7 +304,6 @@ function renderVideos() {
   state.videos.forEach(video => {
     const card = document.createElement('div');
     card.className = 'card media-card';
-    // Utilizando video.titulo com base na atualização do JSON (com fallback para assunto)
     card.innerHTML = `
       <h3>${video.titulo || video.assunto}</h3>
       <a href="${video.url}" target="_blank" rel="noopener noreferrer" class="btn-action youtube">
