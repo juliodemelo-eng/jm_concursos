@@ -916,7 +916,7 @@
         "gabarito": "D",
         "comentario": "Keylogger (Key = Chave/Tecla, Logger = Registrador). É um tipo de spyware altamente nocivo."
       },
-      {
+     {
         "id": 62,
         "disciplina": "Informática (Peso 1)",
         "assunto": "Sistema Operacional Windows",
@@ -930,6 +930,306 @@
         },
         "gabarito": "C",
         "comentario": "Ctrl + Shift + Esc abre o Gerenciador DIRETAMENTE. (Ctrl+Alt+Del abre uma tela de segurança intermediária)."
+      },
+      {
+        "id": 63,
+        "disciplina": "Português",
+        "assunto": "Crase",
+        "enunciado": "Assinale a alternativa em que o uso do acento grave indicativo de crase está CORRETO:",
+        "alternativas": {
+          "A": "O policial dirigiu-se à ela com bastante respeito.",
+          "B": "O suspeito estava disposto à colaborar com as investigações.",
+          "C": "A viatura chegou à delegacia por volta das 22 horas.",
+          "D": "O documento foi entregue à Vossa Excelência na manhã de hoje.",
+          "E": "O pagamento da fiança foi feito à prazo."
+        },
+        "gabarito": "C",
+        "comentario": "Usa-se crase diante da palavra feminina 'delegacia' (preposição a + artigo a). Nas outras opções: A (pronome pessoal), B (verbo), D (pronome de tratamento), E (palavra masculina)."
+      },
+      {
+        "id": 64,
+        "disciplina": "Português",
+        "assunto": "Concordância Verbal",
+        "enunciado": "De acordo com a norma-padrão da Língua Portuguesa, a concordância verbal está correta em:",
+        "alternativas": {
+          "A": "Fazem dez anos que o presídio foi inaugurado.",
+          "B": "Haviam muitos detentos no pátio durante o banho de sol.",
+          "C": "Vão fazer dois meses que a investigação começou.",
+          "D": "Deve haver soluções mais rápidas para a superlotação carcerária.",
+          "E": "Existe falhas no sistema de segurança que precisam ser corrigidas."
+        },
+        "gabarito": "D",
+        "comentario": "O verbo 'haver' no sentido de existir é impessoal e transmite essa impessoalidade ao verbo auxiliar ('Deve haver'). A: 'Faz dez anos'. B: 'Havia muitos'. C: 'Vai fazer'. E: 'Existem falhas'."
+      },
+      {
+        "id": 65,
+        "disciplina": "Português",
+        "assunto": "Pontuação",
+        "enunciado": "Assinale a alternativa em que o uso da vírgula está INCORRETO, por separar indevidamente termos que deveriam estar juntos:",
+        "alternativas": {
+          "A": "Os agentes penitenciários, após o motim, realizaram a contagem dos presos.",
+          "B": "Na manhã seguinte, o diretor do presídio convocou uma reunião.",
+          "C": "O Ministério Público, solicitou a transferência imediata do líder da facção.",
+          "D": "João, o advogado de defesa, apresentou o pedido de habeas corpus.",
+          "E": "A segurança pública, dever do Estado, precisa de mais investimentos."
+        },
+        "gabarito": "C",
+        "comentario": "A vírgula em C separa o sujeito (O Ministério Público) do seu respectivo verbo (solicitou), o que é proibido na norma-padrão."
+      },
+      {
+        "id": 66,
+        "disciplina": "Português",
+        "assunto": "Conjunções",
+        "enunciado": "No período 'O candidato estudou intensamente, POR CONSEGUINTE, obteve excelente classificação', a expressão destacada transmite ideia de:",
+        "alternativas": {
+          "A": "Causa.",
+          "B": "Condição.",
+          "C": "Oposição.",
+          "D": "Conclusão.",
+          "E": "Tempo."
+        },
+        "gabarito": "D",
+        "comentario": "'Por conseguinte' tem valor conclusivo, assim como 'logo', 'portanto', 'então', 'por isso'."
+      },
+      {
+        "id": 67,
+        "disciplina": "Português",
+        "assunto": "Regência Verbal",
+        "enunciado": "Assinale a alternativa que apresenta ERRO de regência verbal de acordo com a norma culta:",
+        "alternativas": {
+          "A": "O agente aspirava ao cargo de chefia do plantão.",
+          "B": "A equipe assistiu ao depoimento da testemunha ocular.",
+          "C": "O delegado não simpatizou com o comportamento do suspeito.",
+          "D": "O policial lembrou o colega de que o prazo estava acabando.",
+          "E": "O juiz implicou na revogação da prisão preventiva."
+        },
+        "gabarito": "E",
+        "comentario": "O verbo 'implicar', no sentido de acarretar/resultar, é transitivo direto e NÃO exige preposição. O correto seria: 'O juiz implicou a revogação...'."
+      },
+      {
+        "id": 68,
+        "disciplina": "Português",
+        "assunto": "Ortografia (Uso dos Porquês)",
+        "enunciado": "Assinale a alternativa que preenche corretamente a lacuna: 'O diretor não explicou o _______ do atraso na transferência.'",
+        "alternativas": {
+          "A": "porque",
+          "B": "por que",
+          "C": "por quê",
+          "D": "porquê",
+          "E": "porqüe"
+        },
+        "gabarito": "D",
+        "comentario": "Escreve-se 'porquê' (junto e com acento) quando tiver valor de substantivo (o motivo, a razão), geralmente precedido pelo artigo 'o'."
+      },
+      {
+        "id": 69,
+        "disciplina": "Português",
+        "assunto": "Colocação Pronominal",
+        "enunciado": "Indique a opção em que a colocação do pronome átono desrespeita a norma-padrão:",
+        "alternativas": {
+          "A": "Não se esqueça de assinar o ponto eletrônico.",
+          "B": "Os colegas que me ajudaram foram promovidos.",
+          "C": "Entregariam-lhe o documento se houvesse tempo.",
+          "D": "Te vejo amanhã na troca de turno do hospital.",
+          "E": "Tudo se resolveu com diálogo entre as partes."
+        },
+        "gabarito": "D",
+        "comentario": "É proibido iniciar oração com pronome oblíquo átono segundo a norma-padrão. O correto seria 'Vejo-te amanhã...'."
+      },
+      {
+        "id": 70,
+        "disciplina": "Português",
+        "assunto": "Acentuação Gráfica",
+        "enunciado": "De acordo com o Novo Acordo Ortográfico, qual palavra abaixo perdeu o acento agudo?",
+        "alternativas": {
+          "A": "Herói.",
+          "B": "Destróier.",
+          "C": "Ideia.",
+          "D": "Chapéu.",
+          "E": "Papéis."
+        },
+        "gabarito": "C",
+        "comentario": "Os ditongos abertos (ei, oi) perderam o acento gráfico nas palavras PAROXÍTONAS (i-dei-a, jiboia, heroico). Nas oxítonas e monossílabos (herói, chapéu), o acento continua."
+      },
+      {
+        "id": 71,
+        "disciplina": "Português",
+        "assunto": "Funções da palavra SE",
+        "enunciado": "Na frase 'Alugam-se celas privativas', a palavra 'se' classifica-se morfossintaticamente como:",
+        "alternativas": {
+          "A": "Índice de indeterminação do sujeito.",
+          "B": "Partícula apassivadora.",
+          "C": "Pronome reflexivo.",
+          "D": "Conjunção subordinativa integrante.",
+          "E": "Conjunção condicional."
+        },
+        "gabarito": "B",
+        "comentario": "O verbo alugar é transitivo direto (quem aluga, aluga algo). Logo, o 'SE' funciona como partícula apassivadora, fazendo com que 'celas privativas' seja o sujeito paciente."
+      },
+      {
+        "id": 72,
+        "disciplina": "Português",
+        "assunto": "Significação das Palavras",
+        "enunciado": "A testemunha relatou o fato com EMINENTE clareza, revelando detalhes de um crime IMINENTE. O sentido dos termos destacados é, respectivamente:",
+        "alternativas": {
+          "A": "Prestes a acontecer / Superior, notável.",
+          "B": "Superior, notável / Prestes a acontecer.",
+          "C": "Duvidoso / Comprovado.",
+          "D": "Pequena / Imediato.",
+          "E": "Verdadeira / Falso."
+        },
+        "gabarito": "B",
+        "comentario": "Eminente significa ilustre, notável, alto. Iminente significa algo que está prestes a ocorrer (urgente, imediato)."
+      },
+      {
+        "id": 73,
+        "disciplina": "Português",
+        "assunto": "Concordância Nominal",
+        "enunciado": "Preencha as lacunas corretamente: 'Estão _______ aos autos do processo as fotografias do local, e a testemunha afirmou estar _______ com a justiça.'",
+        "alternativas": {
+          "A": "anexos - quite",
+          "B": "anexo - quites",
+          "C": "anexas - quites",
+          "D": "anexas - quite",
+          "E": "anexo - quite"
+        },
+        "gabarito": "D",
+        "comentario": "A palavra 'anexo' deve concordar com o substantivo (fotografias = anexas). A palavra 'quite' concorda com o sujeito (a testemunha = quite; no plural seria: as testemunhas estão quites)."
+      },
+      {
+        "id": 74,
+        "disciplina": "Português",
+        "assunto": "Pronomes Relativos",
+        "enunciado": "Assinale a alternativa em que o uso do pronome relativo 'onde' está CORRETO:",
+        "alternativas": {
+          "A": "Aquele é o departamento onde ocorrem as piores crises financeiras.",
+          "B": "Foi uma situação de estresse onde o policial precisou agir rápido.",
+          "C": "O ano de 2023 foi a época onde mais ocorreram aprovações.",
+          "D": "Este é o projeto onde estamos dedicando nossa energia.",
+          "E": "A sala onde o suspeito foi interrogado possuía câmeras."
+        },
+        "gabarito": "E",
+        "comentario": "O pronome relativo 'onde' DEVE ser usado exclusivamente para fazer referência a LUGARES físicos (sala, casa, país, etc)."
+      },
+      {
+        "id": 75,
+        "disciplina": "Português",
+        "assunto": "Crase (Facultativa)",
+        "enunciado": "O acento grave, indicativo de crase, é de uso FACULTATIVO em qual das frases abaixo?",
+        "alternativas": {
+          "A": "Fomos a pé até o local do acidente.",
+          "B": "Entreguei o ofício a minha supervisora direta.",
+          "C": "O acesso a áreas restritas é proibido.",
+          "D": "Chegamos as sete horas em ponto.",
+          "E": "Fez referência a uma regra do edital."
+        },
+        "gabarito": "B",
+        "comentario": "A crase é facultativa antes de pronomes possessivos femininos no singular (minha, sua, nossa). Em A não há crase; em C é proibida (a no singular, palavra no plural); em D é obrigatória; em E é proibida (antes de artigo indefinido)."
+      },
+      {
+        "id": 76,
+        "disciplina": "Português",
+        "assunto": "Conjunções",
+        "enunciado": "Na frase 'CONQUANTO estivesse exausto pelo plantão noturno, ele continuou estudando', a conjunção destacada introduz uma oração com ideia de:",
+        "alternativas": {
+          "A": "Concessão.",
+          "B": "Causa.",
+          "C": "Proporção.",
+          "D": "Consequência.",
+          "E": "Condição."
+        },
+        "gabarito": "A",
+        "comentario": "'Conquanto' é sinônimo de 'embora', 'ainda que', 'se bem que'. Trata-se de uma conjunção concessiva (indica um obstáculo que não impede a ação principal)."
+      },
+      {
+        "id": 77,
+        "disciplina": "Português",
+        "assunto": "Vozes Verbais",
+        "enunciado": "A oração 'O diretor assinou os alvarás de soltura' transposta para a voz passiva analítica assume a seguinte forma:",
+        "alternativas": {
+          "A": "Os alvarás de soltura assinaram-se pelo diretor.",
+          "B": "Assinou-se os alvarás de soltura.",
+          "C": "Os alvarás de soltura foram assinados pelo diretor.",
+          "D": "Os alvarás de soltura tinham sido assinados pelo diretor.",
+          "E": "O diretor estava assinando os alvarás de soltura."
+        },
+        "gabarito": "C",
+        "comentario": "A voz passiva analítica é formada pelo verbo auxiliar (ser/estar) + particípio do verbo principal. Como o verbo está no pretérito perfeito (assinou), o verbo auxiliar vai para o pretérito perfeito (foram)."
+      },
+      {
+        "id": 78,
+        "disciplina": "Português",
+        "assunto": "Regência Nominal",
+        "enunciado": "A lacuna na frase 'Ele é suspeito ___ planejar a fuga e possui aptidão ___ o uso de explosivos' deve ser preenchida, respectivamente, pelas preposições:",
+        "alternativas": {
+          "A": "de / por",
+          "B": "em / para",
+          "C": "por / a",
+          "D": "de / para",
+          "E": "em / com"
+        },
+        "gabarito": "D",
+        "comentario": "Quem é suspeito, é suspeito DE alguma coisa. Quem possui aptidão, possui aptidão PARA alguma coisa."
+      },
+      {
+        "id": 79,
+        "disciplina": "Português",
+        "assunto": "Funções do QUE",
+        "enunciado": "Em 'A arma QUE estava sobre a mesa foi apreendida', a palavra destacada atua sintaticamente como:",
+        "alternativas": {
+          "A": "Conjunção integrante.",
+          "B": "Pronome relativo.",
+          "C": "Partícula expletiva.",
+          "D": "Adjetivo.",
+          "E": "Preposição."
+        },
+        "gabarito": "B",
+        "comentario": "O 'que' retoma o substantivo anterior ('A arma'). Quando puder ser substituído por 'a qual' (A arma a qual estava...), será um pronome relativo."
+      },
+      {
+        "id": 80,
+        "disciplina": "Português",
+        "assunto": "Pontuação",
+        "enunciado": "Assinale a alternativa em que a pontuação está plenamente correta segundo a norma-padrão:",
+        "alternativas": {
+          "A": "Mesmo estudando muito ele, não conseguiu, a aprovação.",
+          "B": "A Polícia Federal deflagrou a operação de madrugada, com sucesso.",
+          "C": "O juiz, determinou a imediata condução, da testemunha.",
+          "D": "Os novos equipamentos, chegaram na semana passada.",
+          "E": "Sem que ninguém esperasse o réu, confessou o crime."
+        },
+        "gabarito": "B",
+        "comentario": "A frase B está na ordem direta, com os adjuntos adverbiais (de madrugada / com sucesso) isolados corretamente no final. Nas outras alternativas há vírgulas separando sujeito e verbo ou sujeito e complemento."
+      },
+      {
+        "id": 81,
+        "disciplina": "Português",
+        "assunto": "Ortografia",
+        "enunciado": "Todas as palavras estão grafadas corretamente em:",
+        "alternativas": {
+          "A": "Previlégio, ascenção, analisar.",
+          "B": "Privilégio, ascensão, analisar.",
+          "C": "Previlégio, ascenção, analizar.",
+          "D": "Privilégio, ascensão, analizar.",
+          "E": "Privilégio, acenção, analisar."
+        },
+        "gabarito": "B",
+        "comentario": "A grafia correta exige: privilégio (com i), ascensão (com s), analisar (com s, pois deriva de análise)."
+      },
+      {
+        "id": 82,
+        "disciplina": "Português",
+        "assunto": "Tempos e Modos Verbais",
+        "enunciado": "Na frase 'SE MANTIVERMOS a calma, resolveremos o problema', o verbo em destaque está no:",
+        "alternativas": {
+          "A": "Futuro do Pretérito do Indicativo.",
+          "B": "Futuro do Subjuntivo.",
+          "C": "Presente do Subjuntivo.",
+          "D": "Infinitivo Pessoal.",
+          "E": "Pretérito Imperfeito do Subjuntivo."
+        },
+        "gabarito": "B",
+        "comentario": "O verbo 'manter' é derivado de 'ter'. No futuro do subjuntivo (que indica possibilidade/hipótese condicional no futuro), a forma correta é 'quando/se nós mantivermos'."
       }
     ],
     "links": [
